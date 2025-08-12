@@ -1,0 +1,42 @@
+/* Write your CSS here */
+.bg-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.mode-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 5px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.light {
+  background-color: #000000;
+  color: #ffffff;
+}
+.dark {
+  background-color: #ffffff;
+  color: #000000;
+  border: 2px solid #000000;
+}
+.btn {
+  height: 48px;
+  width: 136px;
+  border-radius: 5px;
+}
+.light-mode {
+  border: 0px;
+  color: #000000;
+}
+.dark-mode {
+  border: 0px;
+  color: #000000;
+  border: 2px solid #000000;
+}
